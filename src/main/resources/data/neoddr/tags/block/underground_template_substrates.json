@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:deepslate",
+    "minecraft:sculk",
+    "minecraft:sculk_vein",
+    "neoddr:overloaded_sculk",
+    "neoddr:sculk_biter",
+    "neoddr:sculk_biter_on",
+    "neoddr:sculk_biter_charge",
+    "neoddr:sculk_exhaler",
+    "neoddr:sculk_nest",
+    "neoddr:sculk_ribs"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "neoddr:ancient_illusioner_mask_helmet"
+    },
+    "title": {
+      "translate": "advancements.loot_chest.title"
+    },
+    "description": {
+      "translate": "advancements.loot_chest.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "loot_chest": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "neoddr:dungeon"
+          },
+          {
+            "items": "neoddr:void_collar_chestplate"
+          },
+          {
+            "items": "neoddr:ancient_illusioner_mask_helmet"
+          },
+          {
+            "items": "neoddr:warden_helmet"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "neoddr:key_past"
+}

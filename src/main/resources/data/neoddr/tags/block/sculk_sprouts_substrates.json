@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:sculk",
+    "neoddr:overloaded_sculk",
+    "neoddr:infested_sculk",
+    "neoddr:infected_sculk_very_small",
+    "neoddr:infected_sculk_small",
+    "neoddr:infected_sculk_big"
+  ]
+}

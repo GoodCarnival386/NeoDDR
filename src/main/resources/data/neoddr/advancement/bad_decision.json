@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "id": "neoddr:aware_lens"
+    },
+    "title": {
+      "translate": "advancements.bad_decision.title"
+    },
+    "description": {
+      "translate": "advancements.bad_decision.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "bad_decision": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "neoddr:observer"
+            }
+          }
+        ],
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "neoddr:rotten_caverns"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "neoddr:bad_place"
+}

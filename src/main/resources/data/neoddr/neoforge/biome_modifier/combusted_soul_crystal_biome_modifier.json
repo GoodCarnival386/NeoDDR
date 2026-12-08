@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "neoddr:rotten_caverns",
+  "features": "neoddr:combusted_soul_crystal",
+  "step": "vegetal_decoration"
+}

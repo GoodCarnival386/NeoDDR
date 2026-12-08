@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "neoddr:deep_light",
+  "features": "neoddr:ghost_stone_plant",
+  "step": "vegetal_decoration"
+}

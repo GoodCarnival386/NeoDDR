@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "neoddr:plasma_pickaxe"
+    },
+    "title": {
+      "translate": "advancements.unbreaking_one_million.title"
+    },
+    "description": {
+      "translate": "advancements.unbreaking_one_million.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unbreaking_one_million": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "neoddr:plasma_pickaxe"
+          },
+          {
+            "items": "neoddr:plasma_axe"
+          },
+          {
+            "items": "neoddr:plasma_shovel"
+          },
+          {
+            "items": "neoddr:plasma_hoe"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "neoddr:heart_sculk"
+}

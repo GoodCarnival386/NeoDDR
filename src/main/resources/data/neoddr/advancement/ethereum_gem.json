@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "neoddr:etherium_gem"
+    },
+    "title": {
+      "translate": "advancements.ethereum_gem.title"
+    },
+    "description": {
+      "translate": "advancements.ethereum_gem.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ethereum_gem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "neoddr:etherium_gem"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "neoddr:the_forgotten_story"
+}

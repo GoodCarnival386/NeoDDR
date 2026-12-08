@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "neoddr:rotten_caverns",
+  "features": "neoddr:galmium_cloud_2",
+  "step": "underground_structures"
+}

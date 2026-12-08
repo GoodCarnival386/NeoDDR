@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "neoddr:white_neon_lamp"
+    },
+    "title": {
+      "translate": "advancements.neon_lamps.title"
+    },
+    "description": {
+      "translate": "advancements.neon_lamps.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "neon_lamps": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "neoddr:white_neon_lamp_off"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "neoddr:glowing_crystals"
+}

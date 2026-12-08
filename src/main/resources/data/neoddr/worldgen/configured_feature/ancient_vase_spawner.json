@@ -1,0 +1,13 @@
+{
+  "type": "neoddr:overworld_patch",
+  "config": {
+    "tries": 30,
+    "feature": {
+      "feature": {
+        "type": "neoddr:ancient_vase",
+        "config": {}
+      },
+      "placement": []
+    }
+  }
+}

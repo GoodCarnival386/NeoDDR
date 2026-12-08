@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "neoddr:mechanical_yaw_activated_on"
+    },
+    "title": {
+      "translate": "advancements.vault_chest_adv.title"
+    },
+    "description": {
+      "translate": "advancements.vault_chest_adv.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "vault_chest_adv": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "neoddr:vault_chest"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "neoddr:the_forgotten_story"
+}

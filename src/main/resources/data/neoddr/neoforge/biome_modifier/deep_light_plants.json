@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "neoddr:deep_light",
+  "features": [
+    "neoddr:ghost_flowers",
+    "neoddr:moonstone_crystal",
+    "neoddr:phantasmal_flower",
+    "neoddr:phantasmal_sprouts"
+  ],
+  "step": "vegetal_decoration"
+}

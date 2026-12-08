@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "features": "neoddr:galm_traps_spawner_2",
+  "step": "vegetal_decoration"
+}

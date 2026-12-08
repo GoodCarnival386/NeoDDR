@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "neoddr:block/apatine_plant_bottom",
+    "particle": "neoddr:block/apatine_plant_bottom"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:deep_dark",
+  "features": [
+    "neoddr:sculk_moss",
+    "neoddr:sculk_moss_2",
+    "neoddr:sculk_moss_3",
+    "neoddr:sculk_moss_4",
+    "neoddr:sculk_sprouts",
+    "neoddr:sculk_tendril",
+    "neoddr:long_sculk_tendril",
+    "neoddr:pulse_flower",
+    "neoddr:soul_crystal"
+  ],
+  "step": "vegetal_decoration"
+}

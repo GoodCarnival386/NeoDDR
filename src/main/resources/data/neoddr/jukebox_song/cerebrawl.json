@@ -1,0 +1,6 @@
+{
+  "sound_event": "neoddr:randomtrack01",
+  "description": { "translate": "item.neoddr.cerebrawl.desc" },
+  "length_in_seconds": 157,
+  "comparator_output": 0
+}

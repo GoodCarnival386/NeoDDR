@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "neoddr:sculk_heart"
+    },
+    "title": {
+      "translate": "advancements.heart_sculk.title"
+    },
+    "description": {
+      "translate": "advancements.heart_sculk.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "heart_sculk": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "neoddr:heart_goo"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "neoddr:the_forgotten_story"
+}

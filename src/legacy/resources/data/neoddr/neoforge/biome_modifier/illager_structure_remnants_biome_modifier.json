@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "features": "neoddr:illager_structure_remnants",
+  "step": "underground_structures"
+}

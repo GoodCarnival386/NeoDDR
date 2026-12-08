@@ -1,0 +1,13 @@
+{
+  "type": "neoddr:overworld_patch",
+  "config": {
+    "tries": 60,
+    "feature": {
+      "feature": {
+        "type": "neoddr:sculk_trap",
+        "config": {}
+      },
+      "placement": []
+    }
+  }
+}

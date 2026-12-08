@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:void_air",
+    "minecraft:cave_air",
+    "neoddr:galm",
+    "neoddr:spectating_galm",
+    "neoddr:corrupted_deepslate",
+    "neoddr:corrupted_stone",
+    "neoddr:mossy_galm",
+    "neoddr:spectating_galm_closed",
+    "neoddr:petronium",
+    "neoddr:rough_petronium"
+  ]
+}

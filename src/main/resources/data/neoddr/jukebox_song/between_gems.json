@@ -1,0 +1,6 @@
+{
+  "sound_event": "neoddr:betweengems",
+  "description": { "translate": "item.neoddr.between_gems.desc" },
+  "length_in_seconds": 113,
+  "comparator_output": 0
+}
